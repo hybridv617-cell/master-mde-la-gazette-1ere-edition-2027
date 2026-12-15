@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">IAE Lille</title>
+  <path d="M80 5 151 46v68l-71 41L9 114V46z" fill="#ed8a21" stroke="#fff8ec" stroke-width="5"/>
+  <path d="M80 17 140 52v56l-60 35-60-35V52z" fill="none" stroke="#fff8ec" stroke-width="2"/>
+  <text x="80" y="86" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="46" font-weight="800" letter-spacing="-2">IAE</text>
+  <path d="M42 96h76" stroke="#fff" stroke-width="3"/>
+  <text x="80" y="118" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">LILLE</text>
+</svg>
